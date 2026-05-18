@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS bibliotheque CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE bibliotheque;
+
+CREATE TABLE IF NOT EXISTS livres (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    titre VARCHAR(255) NOT NULL,
+    auteur VARCHAR(255) NOT NULL,
+    annee INT NOT NULL,
+    disponible TINYINT(1) DEFAULT 1
+) ENGINE=InnoDB;
